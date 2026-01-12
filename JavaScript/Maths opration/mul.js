@@ -1,0 +1,13 @@
+a="Multiplication";
+b=25;
+c=5;
+d=10;
+console.log(a);
+console.log(a*b);
+console.log(b*d);
+console.log(c*d);
+console.log(d**=5);
+console.log(d*=5);
+console.log(d-=5);
+console.log(d+=5);
+console.log(d=+5);

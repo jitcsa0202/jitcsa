@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Constant</h1>
+    <script>
+        function test(){
+    const x=3;
+    console.log(x); //True
+}
+test();
+
+//Error
+function test(){
+    if(true){
+        const a=100;
+    }
+    console.log(a); // Error
+}
+test();
+    </script>
+</body>
+</html>
