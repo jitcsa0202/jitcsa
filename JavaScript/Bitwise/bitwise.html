@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+//Bitwise Operations
+
+a = 5 & 6;
+//        5=101, 
+//        6=110
+// output:- 100: 4
+document.write("Bitwise AND of 5 & 6 is: " + a + "<br>");
+
+//bitwise OR
+b = 7 | 3;
+
+//        7=111, 
+//        3=011
+// output:- 111 = 7
+document.write("Bitwise OR of 7 | 3 is: " + b + "<br>");
+
+
+//bitwise XOR
+c = 11 ^ 3;
+//       11=1011, 
+//       3= 0011
+// output:- 1000 = 8
+
+document.write("Bitwise XOR of 11 ^ 3 is: " + c + "<br>");
+
+//bitwise NOT
+d = ~4;
+// 4=100
+// output: ~100 :- 011 = 011:= -5
+document.write("Bitwise NOT of ~4 is: " + d + "<br>");
+
+i = ~-9;
+// -9=...11111111111111111111111111110111
+// output: ~...11111111111111111111111111110111 :- 00000000000000000000000000001000 = 8
+// 2^31 = -2147483648, 
+// 2^30 =  1073741824
+// Equal=> 2147483648 - 1073741824 = 1073741824 - 8 = 1073741816
+document.write("Bitwise NOT of ~-9 is: " + i + "<br>");
+
+
+//left shift
+e = 9 << 2;
+// 9=1001,
+// output: 1001 << 2 :- 100100 = 36
+document.write("Left Shift of 9 << 2 is: " + e + "<br>");
+
+
+//right shift
+f = 22 >> 2;
+// 22=10110
+// output: 10110 >> 2 :- 101 = 5
+document.write("Right Shift of 22 >> 2 is: " + f + "<br>");
+
+//Unsigned zero fill right shift
+g = 15 >>> 2;
+// 15=1111
+// output: 1111 >>> 2 :- 11 = 3
+document.write("Zero Fill Right Shift of 15 >>> 2 is: " + g + "<br>");
+
+
+//Unsigned zero fill right shift with negative number
+h = -11 >>> 2;
+// -11=11111...100100
+// output: 11111...100100 >>> 2 :- 1111...1100 = -3
+document.write("Zero Fill Right Shift of -11 >>> 2 is: " + h + "<br>");
+
+
+    </script>
+</body>
+</html>
