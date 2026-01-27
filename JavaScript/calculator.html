@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+</head>
+<body>
+    <h1>Calculator</h1>
+    <input type="inpute no" placeholder="Enter num1">
+    <input type="inpute no" placeholder="Enter num2"> <br><br>
+    <button>Add</button>
+    <button>Subtract</button>
+    <button>Multiply</button>
+    <button>Divide</button>
+    <h2>Result:</h2>
+
+    <script>
+        function calculate(j, operator, k) {
+    switch (operator) {
+        case '+':
+            document.write("addition = " + (j + k) + "<br>");
+            break;
+        case '-':
+            document.write("subtraction = " + (j - k) + "<br>");
+            break;
+        case '*':
+            document.write("multiplication = " + (j * k) + "<br>");
+            break;
+        case '/':
+            document.write("division = " + (j / k) + "<br>");
+            break;
+        case  '%':
+            document.write("remainder = " + (j % k) + "<br>");
+            break;
+}
+    }
+    calculate(6,'+',3);
+    calculate(6,'-',3);
+    calculate(6,'*',3);
+    calculate(6,'/',3);
+    </script>
+
+
+</body>
+</html>
